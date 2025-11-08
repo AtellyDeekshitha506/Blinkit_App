@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386056881013",
+    "project_id": "blinkit2-47131",
+    "storage_bucket": "blinkit2-47131.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386056881013:android:fc60f1b0573f9d2816893c",
+        "android_client_info": {
+          "package_name": "com.example.blinkit_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGH2TS-qQHqIIIsWVdME5SU0yb9Xf7DrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
